@@ -1,0 +1,13 @@
+build/
+impl_*/
+*.jou
+*.log
+*.rpt
+*.bit
+*.jed
+*.svf
+*.vcd
+*.wlf
+*.tmp
+*.bak
+
